@@ -10,7 +10,7 @@
 * Automatically assign courses to user upon signup.
 * Send welcome email upon signup.
 ### Handlers
-* Implement card handler.
+* Implement completion handler.
 ### Maintainability
 * Pull out partials in views.
 ### Testing
