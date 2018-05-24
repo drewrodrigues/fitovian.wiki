@@ -8,6 +8,7 @@
 * Setup error logging to receive email and text on production.
 ### Feature
 * Automatically assign courses to user upon signup.
+* Send welcome email upon signup.
 ### Handlers
 * Implement card handler.
 ### Maintainability
