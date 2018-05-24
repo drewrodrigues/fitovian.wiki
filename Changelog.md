@@ -15,4 +15,6 @@
 * Pull out partials in views.
 ### Testing
 * Test all Stripe interactions ensuring database in synchronized with Stripe through transactions.
+  * Stripe default card ensured.
+  * Stripe deleted and added cards ensured.
 * Test views to ensure admin functionality isn't visible to non-admins.
